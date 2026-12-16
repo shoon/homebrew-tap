@@ -5,21 +5,21 @@ class TakeoutHelperGphotos < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/shoon/takeout-helper-gphotos/releases/download/v0.1.6/takeout-helper-gphotos-v0.1.6-macos-arm64.tar.gz"
-      sha256 "a470701ff808abf10b97b101414567962adc51a9a844c72b77962351a53448f4"
+      url "https://github.com/shoon/takeout-helper-gphotos/releases/download/v0.2.0/takeout-helper-gphotos-v0.2.0-macos-arm64.tar.gz"
+      sha256 "f2dda1c3b70a512879a35100453e53192e470394d98f3d300de855ec751f37a0"
     else
-      url "https://github.com/shoon/takeout-helper-gphotos/releases/download/v0.1.6/takeout-helper-gphotos-v0.1.6-macos-x64.tar.gz"
-      sha256 "bfb3f5e07dcdb5babe05df37e3a4769a509768134e1fecfbf31e5e56f9b7e106"
+      url "https://github.com/shoon/takeout-helper-gphotos/releases/download/v0.2.0/takeout-helper-gphotos-v0.2.0-macos-x64.tar.gz"
+      sha256 "eb08087e9212fd51e63c4ae37a07fa0b5e7a396a1ade77426b10914d51742d70"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/shoon/takeout-helper-gphotos/releases/download/v0.1.6/takeout-helper-gphotos-v0.1.6-linux-arm64.tar.gz"
-      sha256 "8ad44cbd3ce182196e8a0beab446a5b1edf60c4a8a997d9214f0b0b5f14bd0ec"
+      url "https://github.com/shoon/takeout-helper-gphotos/releases/download/v0.2.0/takeout-helper-gphotos-v0.2.0-linux-arm64.tar.gz"
+      sha256 "875312f5031b441a3f2b4fc585339a901c263356b7fe0e23766dd864fa956ddd"
     else
-      url "https://github.com/shoon/takeout-helper-gphotos/releases/download/v0.1.6/takeout-helper-gphotos-v0.1.6-linux-x64.tar.gz"
-      sha256 "319b2caaca12828a8951f1c83bcf76ee6dd3d88d3ab604c68cb280b07d964c15"
+      url "https://github.com/shoon/takeout-helper-gphotos/releases/download/v0.2.0/takeout-helper-gphotos-v0.2.0-linux-x64.tar.gz"
+      sha256 "964f94261d45b109d5f46af7704407f415535aa887a56f20fc32f3e8fbe96b9c"
     end
   end
 
