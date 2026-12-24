@@ -1,16 +1,10 @@
 class FvSshUnlock < Formula
   desc "Monitor and unlock FileVault-protected Macs over SSH"
   homepage "https://github.com/shoon/fv-ssh-unlock"
-  url "https://github.com/shoon/fv-ssh-unlock/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "cbc2a2c43226e6809be103d77506e8f9d26828ed2984c04f5089872f7d9eb55b"
+  url "https://github.com/shoon/fv-ssh-unlock/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "c936bf71fe771715c10d4f8f8116b2a84f60f63ac143bbe02378dde4e2530c90"
   license "Apache-2.0"
   head "https://github.com/shoon/fv-ssh-unlock.git", branch: "main"
-
-  bottle do
-    root_url "https://github.com/shoon/homebrew-tap/releases/download/fv-ssh-unlock-0.3.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "6dcf0f9d30280242a53ae42844892ebf64f81f5a93c0f324bb7ef22d33ed79e7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "1cce36b62c33a92235dcccf2c02852771e4cd690d80d772da7bf0fdbabf40a46"
-  end
 
   depends_on "go" => :build
 
