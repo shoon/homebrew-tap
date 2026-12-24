@@ -6,6 +6,12 @@ class FvSshUnlock < Formula
   license "Apache-2.0"
   head "https://github.com/shoon/fv-ssh-unlock.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/shoon/homebrew-tap/releases/download/fv-ssh-unlock-0.3.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "e92c7d66ce33b0450fb5098aebe8a910b9199a6200109511ed177a73625bcad6"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "0caf049f9cf92b5a1850709ea549a41cef2c1ef5edbfc6138532d5527821d893"
+  end
+
   depends_on "go" => :build
 
   def install
